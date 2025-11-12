@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.1.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Countries.Contracts\Countries.Contracts.csproj" />
+    <ProjectReference Include="..\Countries.Controllers\Countries.Controllers.csproj" />
+    <ProjectReference Include="..\Countries.Managers\Countries.Managers.csproj" />
+    <ProjectReference Include="..\Countries.Middleware\Countries.Middleware.csproj" />
+    <ProjectReference Include="..\Countries.OpenApi\Countries.OpenApi.csproj" />
+    <ProjectReference Include="..\Countries.Services\Countries.Services.csproj" />
+  </ItemGroup>
+
+</Project>
